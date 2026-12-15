@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>개인정보처리방침 · TeamCal</title>
+<meta name="robots" content="noindex">
+<style>
+body{margin:0;background:#fbfaf7;color:#1b1b1d;font:15px/1.75 "Malgun Gothic","Apple SD Gothic Neo",system-ui,sans-serif}
+main{max-width:720px;margin:0 auto;padding:48px 20px 64px}
+h1{font-size:26px;margin:0 0 4px}
+h2{font-size:17px;margin:32px 0 8px}
+p,li{color:#33343a}
+.muted{color:#6b6b70;font-size:13px}
+ul{padding-left:20px}
+a{color:#2754c5}
+</style>
+</head>
+<body>
+<main>
+<h1>개인정보처리방침</h1>
+<p class="muted">TeamCal (Windows 데스크톱 위젯) · 시행일 2026년 11월 12일</p>
+
+<p>TeamCal(이하 "위젯")은 팀 휴가 캘린더와 사용자의 구글 캘린더 일정을 Windows 바탕화면에서 보여주는 개인용 도구입니다. 위젯은 별도의 서버를 운영하지 않으며, 사용자의 정보를 위젯 제작자에게 전송하거나 수집하지 않습니다.</p>
+
+<h2>1. 구글 계정에서 사용하는 정보</h2>
+<ul>
+  <li>캘린더 목록과 일정(제목, 시간, 장소, 색상): 위젯 화면에 "내 일정"을 표시하기 위해 읽습니다.</li>
+  <li>일정 추가: 사용자가 위젯에서 직접 "일정 추가"를 눌렀을 때에만 사용자가 입력한 일정을 사용자의 구글 캘린더에 만듭니다. 기존 일정을 수정하거나 삭제하지 않습니다.</li>
+  <li>새 캘린더: 사용자가 위젯에서 "새 캘린더"를 만들 때에만 사용자의 구글 계정에 캘린더를 만듭니다.</li>
+  <li>공유 링크: 사용자가 "링크 복사"를 누르면 일정 내용을 담은 구글 캘린더 링크를 사용자의 클립보드에 복사합니다. 위젯이 이 링크를 다른 곳에 보내지 않습니다.</li>
+  <li><b>캘린더 표시 색상</b>: 사용자가 위젯에서 색을 고를 때에만 사용자 본인의 캘린더 목록에서 그 캘린더의 표시 색을 바꿉니다. 다른 사람에게 보이는 색은 바뀌지 않습니다.</li>
+  <li>요청하는 권한: <code>calendar.readonly</code>, <code>calendar.events</code>, <code>calendar.app.created</code>, <code>calendar.calendarlist</code></li>
+</ul>
+
+<h2>2. 정보의 저장</h2>
+<ul>
+  <li>구글 일정 데이터는 화면 표시를 위해 실행 중인 위젯의 메모리에만 있으며, 별도로 저장하거나 외부로 보내지 않습니다.</li>
+  <li>구글 로그인 유지를 위한 토큰은 사용자 PC에만 저장되며, Windows 사용자 계정으로 암호화(DPAPI)됩니다.</li>
+  <li>팀 휴가 데이터는 팀 휴가 캘린더 서비스(Supabase)에 저장되며, 팀 휴가 캘린더 웹사이트와 동일한 방식으로 처리됩니다.</li>
+</ul>
+
+<h2>3. 제3자 제공</h2>
+<p>위젯은 사용자의 정보를 판매하거나 제3자에게 제공하지 않습니다. 구글 API에서 받은 정보의 사용은 <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API 서비스 사용자 데이터 정책</a>(제한적 사용 요건 포함)을 따릅니다.</p>
+
+<h2>4. 연결 해제와 삭제</h2>
+<ul>
+  <li>위젯 메뉴(⋯) → 내 일정 → "연결 해제"를 누르면 PC에 저장된 로그인 토큰이 삭제됩니다.</li>
+  <li>구글 계정 쪽 권한은 <a href="https://myaccount.google.com/permissions">Google 계정 → 보안 → 서드 파티 액세스</a>에서 언제든 삭제할 수 있습니다.</li>
+  <li>위젯을 삭제하려면 <code>%LOCALAPPDATA%\TeamLeaveWidget</code> 폴더를 지우면 모든 로컬 데이터가 삭제됩니다.</li>
+</ul>
+
+<h2>5. 문의</h2>
+<p>이 위젯은 팀 내부용으로 제작되었습니다. 문의는 위젯 제작자에게 해 주세요.</p>
+
+<p class="muted"><a href="./">TeamCal 소개로 돌아가기</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,7 @@
+{
+  "version": "2.5.1",
+  "url": "TeamCalExternal.ps1",
+  "setup": "https://github.com/none-HongCheol/Plait/releases/download/v2.5.1/Plait_setup.exe",
+  "sha256": "2D606299185729C19722E6E7E5B03AD644A007F91ECA062D6B3CB8DFA1AC154F",
+  "notes": "함께 쓰는 캘린더에서 사람마다 마지막으로 맞춘 시각과 내 연동 상태가 보여요"
+}
