@@ -1,7 +1,7 @@
 {
-  "version": "2.5.3",
+  "version": "2.5.4",
   "url": "TeamCalExternal.ps1",
-  "setup": "https://github.com/none-HongCheol/Plait/releases/download/v2.5.3/Plait_setup.exe",
-  "sha256": "A91D548AE57724411F16CDE48BC3A485D1715DEF305E3BBC7AEE0EA67C0FCDF2",
-  "notes": "공유가 끝난 직후 구글·네이버 일정이 지워질 수 있던 문제 수정 · 짧아진 캘린더 창 · 해제"
+  "setup": "https://github.com/none-HongCheol/Plait/releases/download/v2.5.4/Plait_setup.exe",
+  "sha256": "14214BBDF99CB430026E3EAC3CB3721718B3C08AEB6306AF28F1C681DDC8DFC7",
+  "notes": "캘린더 줄 접기 · 공유가 끝난 직후 구글·네이버 일정이 지워질 수 있던 문제 수정(2.5.3)"
 }
