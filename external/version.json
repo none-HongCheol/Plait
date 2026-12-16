@@ -1,7 +1,7 @@
 {
-  "version": "2.5.2",
+  "version": "2.5.3",
   "url": "TeamCalExternal.ps1",
-  "setup": "https://github.com/none-HongCheol/Plait/releases/download/v2.5.2/Plait_setup.exe",
-  "sha256": "132AE294804767AFCD7AA0C2388926B594CB6A308864A3736952E84C85EF2DEE",
-  "notes": "함께 쓰는 캘린더를 지울 때 모두에게서 삭제하거나 주인을 넘기고 나갈 수 있어요 · 친구의 구글·네이버는 그대로"
+  "setup": "https://github.com/none-HongCheol/Plait/releases/download/v2.5.3/Plait_setup.exe",
+  "sha256": "A91D548AE57724411F16CDE48BC3A485D1715DEF305E3BBC7AEE0EA67C0FCDF2",
+  "notes": "공유가 끝난 직후 구글·네이버 일정이 지워질 수 있던 문제 수정 · 짧아진 캘린더 창 · 해제"
 }
