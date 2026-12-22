@@ -1,7 +1,7 @@
 {
-  "version": "2.5.9",
+  "version": "2.5.10",
   "url": "TeamCalExternal.ps1",
-  "setup": "https://github.com/none-HongCheol/Plait/releases/download/v2.5.9/Plait_setup.exe",
-  "sha256": "F5299E3DB9EBBBBE3023E52D54AD93571B532EE8761D65ECE4220E3903A64EF4",
-  "notes": "달력 휴가를 이름 글자로 · 휴가 [팀원 | 전체] 고르기"
+  "setup": "https://github.com/none-HongCheol/Plait/releases/download/v2.5.10/Plait_setup.exe",
+  "sha256": "BAA8D56B073EFEC9AB776F3E5FD2C4869B3DA876971FBA5A5A533B733FC94949",
+  "notes": "오늘 버튼 · 지난 알림 눌러 이동 · 알림 범위 · 휴가 표시 간단히"
 }
