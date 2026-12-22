@@ -1,7 +1,7 @@
 {
-  "version": "2.5.8",
+  "version": "2.5.9",
   "url": "TeamCalExternal.ps1",
-  "setup": "https://github.com/none-HongCheol/Plait/releases/download/v2.5.8/Plait_setup.exe",
-  "sha256": "E6FA3647A0D2512EFEF87F95711E5CCF2423E2C8605F765CB7BFF25C917D0D10",
-  "notes": "지운 사람 표시 · 지난 알림 · 스타일 미리보기 · 구글·네이버 열기 옮김"
+  "setup": "https://github.com/none-HongCheol/Plait/releases/download/v2.5.9/Plait_setup.exe",
+  "sha256": "F5299E3DB9EBBBBE3023E52D54AD93571B532EE8761D65ECE4220E3903A64EF4",
+  "notes": "달력 휴가를 이름 글자로 · 휴가 [팀원 | 전체] 고르기"
 }
