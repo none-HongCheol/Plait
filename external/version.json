@@ -1,7 +1,7 @@
 {
-  "version": "2.5.5",
+  "version": "2.5.6",
   "url": "TeamCalExternal.ps1",
-  "setup": "https://github.com/none-HongCheol/Plait/releases/download/v2.5.5/Plait_setup.exe",
-  "sha256": "060C780F26A87E0ECD41AC7D0B6653EFEB57637557943118B29E6DC7E5E19FCA",
-  "notes": "아래로 끌어 달력 늘리기 · 공유한 캘린더 데드라인 복구 · 캘린더 줄 접기(2.5.4)"
+  "setup": "https://github.com/none-HongCheol/Plait/releases/download/v2.5.6/Plait_setup.exe",
+  "sha256": "77A99671A83B972AFA798BDFE604D2885B6A1F92497788448F07FD741E114EBB",
+  "notes": "공유 캘린더 변경 알림 · 작업 표시줄 붉은 칸 · 공유 끝 알림 · 데드라인 개수"
 }
