@@ -1,7 +1,7 @@
 {
-  "version": "2.5.7",
+  "version": "2.5.8",
   "url": "TeamCalExternal.ps1",
-  "setup": "https://github.com/none-HongCheol/Plait/releases/download/v2.5.7/Plait_setup.exe",
-  "sha256": "6AE672C6BE68942F4A32BD1CFA9AAF5A06584C950311E82209A97E5DC29CE23C",
-  "notes": "스타일 고르기(심플·투데이) · 바꾼 사람 표시 · 캘린더별 알림 끄기"
+  "setup": "https://github.com/none-HongCheol/Plait/releases/download/v2.5.8/Plait_setup.exe",
+  "sha256": "E6FA3647A0D2512EFEF87F95711E5CCF2423E2C8605F765CB7BFF25C917D0D10",
+  "notes": "지운 사람 표시 · 지난 알림 · 스타일 미리보기 · 구글·네이버 열기 옮김"
 }
