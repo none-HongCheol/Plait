@@ -1,7 +1,7 @@
 {
-  "version": "2.5.17",
+  "version": "2.5.18",
   "url": "TeamCalExternal.ps1",
-  "setup": "https://github.com/none-HongCheol/Plait/releases/download/v2.5.17/Plait_setup.exe",
-  "sha256": "F830F20B1472471F2643F0861B099A865C9E61BF192451A96CAE60408F62880D",
-  "notes": "반복 일정 만들기 · 달력 두 번 누르기 고침"
+  "setup": "https://github.com/none-HongCheol/Plait/releases/download/v2.5.18/Plait_setup.exe",
+  "sha256": "334081844D448754506F006C14B0B244AAB5FEA9CF8A2A3B63489E378B3F41F2",
+  "notes": "투데이 스타일에서 달력이 제자리에"
 }
