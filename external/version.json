@@ -1,7 +1,7 @@
 {
-  "version": "2.5.15",
+  "version": "2.5.16",
   "url": "TeamCalExternal.ps1",
-  "setup": "https://github.com/none-HongCheol/Plait/releases/download/v2.5.15/Plait_setup.exe",
-  "sha256": "93329AF07149776BAD1B0F31488FBBD6B1D1200B031355BF49EEB8AFF185DC86",
-  "notes": "한 줄로 일정 넣기 · 네이버 일정 추가와 수정"
+  "setup": "https://github.com/none-HongCheol/Plait/releases/download/v2.5.16/Plait_setup.exe",
+  "sha256": "DDE684428A1E3D25BACF668138026E880A437C1CFCD66461CD7F0A77C5C6812D",
+  "notes": "시작 전 알림 · 최근 장소 고르기 · 네이버 일정 × 삭제 고침"
 }
