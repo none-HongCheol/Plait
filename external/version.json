@@ -1,7 +1,7 @@
 {
-  "version": "2.5.14",
+  "version": "2.5.15",
   "url": "TeamCalExternal.ps1",
-  "setup": "https://github.com/none-HongCheol/Plait/releases/download/v2.5.14/Plait_setup.exe",
-  "sha256": "516B215A90E8102D949CCBE9E7B3126685C97F24F7D05C5CF97A44E14AEDFF21",
-  "notes": "다가오는 휴가 인원 바로잡기 · 네이버 일정 표시"
+  "setup": "https://github.com/none-HongCheol/Plait/releases/download/v2.5.15/Plait_setup.exe",
+  "sha256": "93329AF07149776BAD1B0F31488FBBD6B1D1200B031355BF49EEB8AFF185DC86",
+  "notes": "한 줄로 일정 넣기 · 네이버 일정 추가와 수정"
 }
