@@ -1,7 +1,7 @@
 {
-  "version": "2.5.11",
+  "version": "2.5.12",
   "url": "TeamCalExternal.ps1",
-  "setup": "https://github.com/none-HongCheol/Plait/releases/download/v2.5.11/Plait_setup.exe",
-  "sha256": "03B7E10FCFE0408BE09B61B90E6AEEB9AD88E0A11A494A9DC915692BCF7A75A7",
-  "notes": "일정 찾기 (돋보기 · Ctrl+F)"
+  "setup": "https://github.com/none-HongCheol/Plait/releases/download/v2.5.12/Plait_setup.exe",
+  "sha256": "BD473A356BD2DB15EA2FBA46B61BC72A3BB44726FD4F2DFCC3F514290ABA8A20",
+  "notes": "다가오는 휴가를 날짜 옆에 짧게 · 누르면 팝업"
 }
