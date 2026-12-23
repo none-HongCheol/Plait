@@ -1,7 +1,7 @@
 {
-  "version": "2.5.12",
+  "version": "2.5.13",
   "url": "TeamCalExternal.ps1",
-  "setup": "https://github.com/none-HongCheol/Plait/releases/download/v2.5.12/Plait_setup.exe",
-  "sha256": "BD473A356BD2DB15EA2FBA46B61BC72A3BB44726FD4F2DFCC3F514290ABA8A20",
-  "notes": "다가오는 휴가를 날짜 옆에 짧게 · 누르면 팝업"
+  "setup": "https://github.com/none-HongCheol/Plait/releases/download/v2.5.13/Plait_setup.exe",
+  "sha256": "F746567076F04BBE8EDC3462D23575ADCA396962B77D9EAE5B9F0EFDB2A5608A",
+  "notes": "네이버 일정이 안 보이던 문제 고침 · 일정 복사 · 휴가 팝업"
 }
