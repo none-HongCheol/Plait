@@ -1,7 +1,7 @@
 {
-  "version": "2.5.18",
+  "version": "2.5.19",
   "url": "TeamCalExternal.ps1",
-  "setup": "https://github.com/none-HongCheol/Plait/releases/download/v2.5.18/Plait_setup.exe",
-  "sha256": "334081844D448754506F006C14B0B244AAB5FEA9CF8A2A3B63489E378B3F41F2",
-  "notes": "투데이 스타일에서 달력이 제자리에"
+  "setup": "https://github.com/none-HongCheol/Plait/releases/download/v2.5.19/Plait_setup.exe",
+  "sha256": "85C10B5E1D02CB9A3805F69350B221EA9EFB7129809AE9233257BD8BC98C0D6A",
+  "notes": "연필로 한 번 눌러 수정 · 알림에서 바로 열기 · 생일은 매년으로"
 }
