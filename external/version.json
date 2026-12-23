@@ -2,6 +2,6 @@
   "version": "2.5.17",
   "url": "TeamCalExternal.ps1",
   "setup": "https://github.com/none-HongCheol/Plait/releases/download/v2.5.17/Plait_setup.exe",
-  "sha256": "\F830F20B1472471F2643F0861B099A865C9E61BF192451A96CAE60408F62880",
+  "sha256": "F830F20B1472471F2643F0861B099A865C9E61BF192451A96CAE60408F62880D",
   "notes": "반복 일정 만들기 · 달력 두 번 누르기 고침"
 }
